@@ -1,0 +1,594 @@
+{
+  "upload_type": "dataset",
+  "title": "Official Post — Global Regulatory, Legislative & Central Bank News Corpus (2026) — 364 Dispatches",
+  "creators": [
+    {
+      "name": "Official Post Editorial Desk",
+      "affiliation": "Official Post (officialpost.org)"
+    }
+  ],
+  "description": "<p>Automated open news corpus (CSV, JSONL, Frictionless Data Package, Wikidata QuickStatements, and per-jurisdiction Markdown desk directories) of <a href='https://www.officialpost.org/'><strong>Official Post</strong></a> (https://www.officialpost.org), indexing <strong>364</strong> plain-English regulatory, legislative, and central bank news dispatches across <strong>20</strong> jurisdictions and <strong>124</strong> issuing authorities, reported directly from primary documents in <a href='https://www.indexdata.org/'>Index Data</a>. Mirrored across Harvard Dataverse (<a href='https://doi.org/10.7910/DVN/XLW59A'>10.7910/DVN/XLW59A</a>), Figshare (<a href='https://doi.org/10.6084/m9.figshare.34960054'>10.6084/m9.figshare.34960054</a>), OSF (<a href='https://osf.io/e7j3k/'>https://osf.io/e7j3k/</a>), Hugging Face (<a href='https://huggingface.co/datasets/Schtumpfnagel/officialpost-news-index'>officialpost-news-index</a>), GitHub (<a href='https://github.com/Schtumpfnagel/officialpost-news-index'>officialpost-news-index</a>), and Wikidata (<a href='https://www.wikidata.org/wiki/Q142090813'>Q142090813</a>).</p>",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "language": "eng",
+  "keywords": [
+    "Official Post",
+    "regulatory news",
+    "legislation",
+    "central banks",
+    "journalism",
+    "open data"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://www.officialpost.org/",
+      "relation": "isSupplementTo",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://www.officialpost.org/about/",
+      "relation": "isDocumentedBy",
+      "resource_type": "publication-other"
+    },
+    {
+      "identifier": "https://www.officialpost.org/editorial-policy/",
+      "relation": "isDocumentedBy",
+      "resource_type": "publication-technicalnote"
+    },
+    {
+      "identifier": "https://www.officialpost.org/news-sitemap.xml",
+      "relation": "isDocumentedBy",
+      "resource_type": "publication-technicalnote"
+    },
+    {
+      "identifier": "https://www.officialpost.org/llms.txt",
+      "relation": "isDocumentedBy",
+      "resource_type": "publication-technicalnote"
+    },
+    {
+      "identifier": "https://www.officialpost.org/llms-full.txt",
+      "relation": "isDocumentedBy",
+      "resource_type": "publication-technicalnote"
+    },
+    {
+      "identifier": "https://doi.org/10.7910/DVN/XLW59A",
+      "relation": "isIdenticalTo",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://doi.org/10.6084/m9.figshare.34960054",
+      "relation": "isIdenticalTo",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://osf.io/e7j3k/",
+      "relation": "isIdenticalTo",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://huggingface.co/datasets/Schtumpfnagel/officialpost-news-index",
+      "relation": "isIdenticalTo",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://github.com/Schtumpfnagel/officialpost-news-index",
+      "relation": "isSupplementTo",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "https://www.wikidata.org/wiki/Q142090813",
+      "relation": "isDescribedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://www.indexdata.org/",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://doi.org/10.5281/zenodo.23612006",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://www.officialpost.org/australia/",
+      "relation": "isSupplementTo",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://www.officialpost.org/austria/",
+      "relation": "isSupplementTo",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://www.officialpost.org/belgium/",
+      "relation": "isSupplementTo",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://www.officialpost.org/brazil/",
+      "relation": "isSupplementTo",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://www.officialpost.org/canada/",
+      "relation": "isSupplementTo",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://www.officialpost.org/denmark/",
+      "relation": "isSupplementTo",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://www.officialpost.org/european-union/",
+      "relation": "isSupplementTo",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://www.officialpost.org/france/",
+      "relation": "isSupplementTo",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://www.officialpost.org/germany/",
+      "relation": "isSupplementTo",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://www.officialpost.org/iceland/",
+      "relation": "isSupplementTo",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://www.officialpost.org/international/",
+      "relation": "isSupplementTo",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://www.officialpost.org/ireland/",
+      "relation": "isSupplementTo",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://www.officialpost.org/japan/",
+      "relation": "isSupplementTo",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://www.officialpost.org/liechtenstein/",
+      "relation": "isSupplementTo",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://www.officialpost.org/philippines/",
+      "relation": "isSupplementTo",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://www.officialpost.org/saudi-arabia/",
+      "relation": "isSupplementTo",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://www.officialpost.org/ukraine/",
+      "relation": "isSupplementTo",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://www.officialpost.org/united-kingdom/",
+      "relation": "isSupplementTo",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://www.officialpost.org/united-nations/",
+      "relation": "isSupplementTo",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://www.officialpost.org/united-states/",
+      "relation": "isSupplementTo",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://www.officialpost.org/world-bank-study-identifies-pathways-to-economic-self-reliance-for-displaced-populations/",
+      "relation": "references",
+      "resource_type": "publication-report"
+    },
+    {
+      "identifier": "https://www.officialpost.org/dea-places-strict-schedule-i-controls-on-potent-kratom-alkaloids/",
+      "relation": "references",
+      "resource_type": "publication-report"
+    },
+    {
+      "identifier": "https://www.officialpost.org/federal-reserve-to-vote-on-new-capital-requirements-for-major-banking-institutions/",
+      "relation": "references",
+      "resource_type": "publication-report"
+    },
+    {
+      "identifier": "https://www.officialpost.org/pharmacist-jailed-for-falsifying-thousands-of-covid-19-test-results/",
+      "relation": "references",
+      "resource_type": "publication-report"
+    },
+    {
+      "identifier": "https://www.officialpost.org/high-court-backs-ofcom-sanctions-against-gb-news-over-impartiality-breaches/",
+      "relation": "references",
+      "resource_type": "publication-report"
+    },
+    {
+      "identifier": "https://www.officialpost.org/high-court-issues-unexplained-wealth-order-against-khabibula-family-and-business/",
+      "relation": "references",
+      "resource_type": "publication-report"
+    },
+    {
+      "identifier": "https://www.officialpost.org/high-court-upholds-government-use-of-crowborough-camp-for-asylum-accommodation/",
+      "relation": "references",
+      "resource_type": "publication-report"
+    },
+    {
+      "identifier": "https://www.officialpost.org/uk-government-audit-reveals-gaps-in-medical-records-for-nuclear-test-veterans/",
+      "relation": "references",
+      "resource_type": "publication-report"
+    },
+    {
+      "identifier": "https://www.officialpost.org/philippines-bans-excessive-id-data-collection-for-government-mandated-privileges/",
+      "relation": "references",
+      "resource_type": "publication-report"
+    },
+    {
+      "identifier": "https://www.officialpost.org/eiopa-proposes-standardized-definitions-to-clarify-natural-catastrophe-insurance-coverage/",
+      "relation": "references",
+      "resource_type": "publication-report"
+    },
+    {
+      "identifier": "https://www.officialpost.org/usda-proposes-sweeping-nutrition-overhaul-for-school-meals-to-combat-chronic-disease/",
+      "relation": "references",
+      "resource_type": "publication-report"
+    },
+    {
+      "identifier": "https://www.officialpost.org/single-women-in-india-face-pink-tax-in-rental-market-world-bank-study-finds/",
+      "relation": "references",
+      "resource_type": "publication-report"
+    },
+    {
+      "identifier": "https://www.officialpost.org/world-bank-secures-7-billion-insurance-deal-to-boost-emerging-market-lending/",
+      "relation": "references",
+      "resource_type": "publication-report"
+    },
+    {
+      "identifier": "https://www.officialpost.org/justice-department-proposes-new-rules-to-separate-prison-housing-by-biological-sex/",
+      "relation": "references",
+      "resource_type": "publication-report"
+    },
+    {
+      "identifier": "https://www.officialpost.org/uk-justice-ministry-faces-governance-downgrade-amidst-rising-capacity-pressures/",
+      "relation": "references",
+      "resource_type": "publication-report"
+    },
+    {
+      "identifier": "https://www.officialpost.org/uk-government-unveils-operational-rules-for-industrial-electricity-cost-relief/",
+      "relation": "references",
+      "resource_type": "publication-report"
+    },
+    {
+      "identifier": "https://www.officialpost.org/philippines-probes-foreign-operated-fish-cages-in-pangasinan-waters/",
+      "relation": "references",
+      "resource_type": "publication-report"
+    },
+    {
+      "identifier": "https://www.officialpost.org/climate-change-intensified-november-2026-tornado-storms-in-southern-brazil/",
+      "relation": "references",
+      "resource_type": "publication-report"
+    },
+    {
+      "identifier": "https://www.officialpost.org/air-france-klm-rebrands-as-aravel-group-to-strengthen-european-aviation-identity/",
+      "relation": "references",
+      "resource_type": "publication-report"
+    },
+    {
+      "identifier": "https://www.officialpost.org/reinsurer-scor-unveils-uplift-2029-plan-with-higher-profit-and-dividend-targets/",
+      "relation": "references",
+      "resource_type": "publication-report"
+    },
+    {
+      "identifier": "https://www.officialpost.org/safran-announces-e3-65-billion-acquisition-of-defense-optronics-specialist-theon/",
+      "relation": "references",
+      "resource_type": "publication-report"
+    },
+    {
+      "identifier": "https://www.officialpost.org/world-bank-warns-south-africas-water-crisis-threatens-long-term-economic-stability/",
+      "relation": "references",
+      "resource_type": "publication-report"
+    },
+    {
+      "identifier": "https://www.officialpost.org/commerce-department-refines-polysilicon-import-tariffs-and-onshoring-exemptions/",
+      "relation": "references",
+      "resource_type": "publication-report"
+    },
+    {
+      "identifier": "https://www.officialpost.org/white-house-extends-national-emergency-status-for-global-illicit-drug-trafficking/",
+      "relation": "references",
+      "resource_type": "publication-report"
+    },
+    {
+      "identifier": "https://www.officialpost.org/uk-government-launches-inquiry-into-online-misogynistic-image-based-abuse/",
+      "relation": "references",
+      "resource_type": "publication-report"
+    },
+    {
+      "identifier": "https://www.officialpost.org/irish-fiscal-council-warns-of-jenga-budgeting-risks-amid-high-spending/",
+      "relation": "references",
+      "resource_type": "publication-report"
+    },
+    {
+      "identifier": "https://www.officialpost.org/france-releases-agribalyse-4-0-to-standardize-national-food-environmental-impact-data/",
+      "relation": "references",
+      "resource_type": "publication-report"
+    },
+    {
+      "identifier": "https://www.officialpost.org/societe-generale-launches-e1-25-billion-extraordinary-share-buy-back-program/",
+      "relation": "references",
+      "resource_type": "publication-report"
+    },
+    {
+      "identifier": "https://www.officialpost.org/rki-publishes-comprehensive-lessons-learned-report-on-covid-19-public-health-measures/",
+      "relation": "references",
+      "resource_type": "publication-report"
+    },
+    {
+      "identifier": "https://www.officialpost.org/world-bank-study-reveals-low-ebola-preparedness-and-high-misinformation-in-bukavu/",
+      "relation": "references",
+      "resource_type": "publication-report"
+    },
+    {
+      "identifier": "https://www.officialpost.org/nasa-models-hypothetical-asteroid-impact-scenario-for-disaster-response-planning/",
+      "relation": "references",
+      "resource_type": "publication-report"
+    },
+    {
+      "identifier": "https://www.officialpost.org/presidential-order-restricts-foreign-aid-to-nations-failing-human-trafficking-standards/",
+      "relation": "references",
+      "resource_type": "publication-report"
+    },
+    {
+      "identifier": "https://www.officialpost.org/house-ethics-committee-files-contempt-report-against-brandon-phillips/",
+      "relation": "references",
+      "resource_type": "publication-report"
+    },
+    {
+      "identifier": "https://www.officialpost.org/house-committee-advances-legislation-to-establish-u-s-strategic-bitcoin-reserve/",
+      "relation": "references",
+      "resource_type": "publication-report"
+    },
+    {
+      "identifier": "https://www.officialpost.org/house-bill-aims-to-restrict-federal-funding-for-specific-civics-and-history-curricula/",
+      "relation": "references",
+      "resource_type": "publication-report"
+    },
+    {
+      "identifier": "https://www.officialpost.org/senate-committee-probes-strategies-to-restore-u-s-generic-drug-manufacturing/",
+      "relation": "references",
+      "resource_type": "publication-report"
+    },
+    {
+      "identifier": "https://www.officialpost.org/senate-resolution-challenges-epa-approval-of-california-harbor-craft-emission-rules/",
+      "relation": "references",
+      "resource_type": "publication-report"
+    },
+    {
+      "identifier": "https://www.officialpost.org/senate-bill-proposes-mandatory-disclosure-of-top-super-pac-donors-in-political-ads/",
+      "relation": "references",
+      "resource_type": "publication-report"
+    },
+    {
+      "identifier": "https://www.officialpost.org/senate-passes-south-china-sea-strategy-act-to-counter-regional-maritime-aggression/",
+      "relation": "references",
+      "resource_type": "publication-report"
+    },
+    {
+      "identifier": "https://www.officialpost.org/house-sets-floor-debate-for-congressional-stock-bans-and-labor-classification-reforms/",
+      "relation": "references",
+      "resource_type": "publication-report"
+    },
+    {
+      "identifier": "https://www.officialpost.org/new-federal-law-mandates-strict-pre-payment-verification-to-curb-government-fraud/",
+      "relation": "references",
+      "resource_type": "publication-report"
+    },
+    {
+      "identifier": "https://www.officialpost.org/house-bill-seeks-to-protect-franchise-model-from-joint-employer-liability/",
+      "relation": "references",
+      "resource_type": "publication-report"
+    },
+    {
+      "identifier": "https://www.officialpost.org/house-passes-bill-to-streamline-medicare-advantage-prior-authorization-processes/",
+      "relation": "references",
+      "resource_type": "publication-report"
+    },
+    {
+      "identifier": "https://www.officialpost.org/house-bill-expands-state-and-victim-access-to-unredacted-epstein-investigation-records/",
+      "relation": "references",
+      "resource_type": "publication-report"
+    },
+    {
+      "identifier": "https://www.officialpost.org/uk-audit-watchdog-warns-of-long-term-fiscal-risks-in-public-service-pension-schemes/",
+      "relation": "references",
+      "resource_type": "publication-report"
+    },
+    {
+      "identifier": "https://www.officialpost.org/uk-court-demands-judicial-independence-guarantees-in-polish-extradition-case/",
+      "relation": "references",
+      "resource_type": "publication-report"
+    },
+    {
+      "identifier": "https://www.officialpost.org/uk-court-orders-extradition-of-former-polish-official-over-procurement-allegations/",
+      "relation": "references",
+      "resource_type": "publication-report"
+    },
+    {
+      "identifier": "https://www.officialpost.org/high-court-quashes-dpp-decision-not-to-prosecute-alleged-sexual-offences/",
+      "relation": "references",
+      "resource_type": "publication-report"
+    },
+    {
+      "identifier": "https://www.officialpost.org/contract-killer-sentenced-to-whole-life-order-for-historical-murders/",
+      "relation": "references",
+      "resource_type": "publication-report"
+    },
+    {
+      "identifier": "https://www.officialpost.org/philippines-boosts-el-nino-farm-funding-to-%e2%82%b1100-billion-and-launches-road-ppp-program/",
+      "relation": "references",
+      "resource_type": "publication-report"
+    },
+    {
+      "identifier": "https://www.officialpost.org/eiopa-proposes-shift-to-outcomes-focused-supervision-for-insurance-investment-products/",
+      "relation": "references",
+      "resource_type": "publication-report"
+    },
+    {
+      "identifier": "https://www.officialpost.org/danish-audit-finds-critical-security-oversight-in-national-digital-id-infrastructure/",
+      "relation": "references",
+      "resource_type": "publication-report"
+    },
+    {
+      "identifier": "https://www.officialpost.org/world-bank-outlines-reform-roadmap-to-stabilize-colombias-ailing-health-system/",
+      "relation": "references",
+      "resource_type": "publication-report"
+    },
+    {
+      "identifier": "https://www.officialpost.org/world-bank-launches-400-million-fund-to-decarbonize-global-textile-supply-chains/",
+      "relation": "references",
+      "resource_type": "publication-report"
+    },
+    {
+      "identifier": "https://www.officialpost.org/cdc-issues-emergency-guidance-on-ebola-virus-outbreak-following-who-global-alert/",
+      "relation": "references",
+      "resource_type": "publication-report"
+    },
+    {
+      "identifier": "https://www.officialpost.org/dea-finalizes-new-telemedicine-rules-for-controlled-substance-prescriptions/",
+      "relation": "references",
+      "resource_type": "publication-report"
+    },
+    {
+      "identifier": "https://www.officialpost.org/usda-announces-per-acre-payment-rates-for-new-harvest-fuel-relief-program/",
+      "relation": "references",
+      "resource_type": "publication-report"
+    },
+    {
+      "identifier": "https://www.officialpost.org/un-security-council-renews-somalia-arms-embargo-and-anti-terrorism-financial-measures/",
+      "relation": "references",
+      "resource_type": "publication-report"
+    },
+    {
+      "identifier": "https://www.officialpost.org/high-court-sets-transparency-rules-for-high-stakes-potanin-divorce-financial-hearing/",
+      "relation": "references",
+      "resource_type": "publication-report"
+    },
+    {
+      "identifier": "https://www.officialpost.org/uk-government-proposes-new-licensing-regime-and-sales-ban-for-crossbows/",
+      "relation": "references",
+      "resource_type": "publication-report"
+    },
+    {
+      "identifier": "https://www.officialpost.org/uk-government-launches-global-tracker-to-monitor-building-sector-carbon-emissions/",
+      "relation": "references",
+      "resource_type": "publication-report"
+    },
+    {
+      "identifier": "https://www.officialpost.org/uk-government-establishes-new-cabinet-committee-to-oversee-ai-safety-and-sovereign-growth/",
+      "relation": "references",
+      "resource_type": "publication-report"
+    },
+    {
+      "identifier": "https://www.officialpost.org/uk-health-security-agency-updates-routine-immunisation-schedule-for-september-2026/",
+      "relation": "references",
+      "resource_type": "publication-report"
+    },
+    {
+      "identifier": "https://www.officialpost.org/oecd-urges-governments-to-move-beyond-ai-pilots-with-better-impact-measurement/",
+      "relation": "references",
+      "resource_type": "publication-report"
+    },
+    {
+      "identifier": "https://www.officialpost.org/forvia-completes-e1-8-billion-sale-of-interiors-business-to-apollo-funds/",
+      "relation": "references",
+      "resource_type": "publication-report"
+    },
+    {
+      "identifier": "https://www.officialpost.org/ancient-dna-evidence-confirms-cacao-consumption-in-mississippian-georgia-city/",
+      "relation": "references",
+      "resource_type": "publication-report"
+    },
+    {
+      "identifier": "https://www.officialpost.org/new-study-identifies-diverse-sars-cov-2-related-viruses-in-cambodian-bat-populations/",
+      "relation": "references",
+      "resource_type": "publication-report"
+    },
+    {
+      "identifier": "https://www.officialpost.org/european-health-agencies-assess-risks-of-emerging-shamonda-virus-in-livestock/",
+      "relation": "references",
+      "resource_type": "publication-report"
+    },
+    {
+      "identifier": "https://www.officialpost.org/ecb-warns-italys-proposed-bank-tax-hikes-could-stifle-lending-and-economic-growth/",
+      "relation": "references",
+      "resource_type": "publication-report"
+    },
+    {
+      "identifier": "https://www.officialpost.org/court-of-appeal-reviews-libel-ruling-over-music-reviews-description-of-journalist/",
+      "relation": "references",
+      "resource_type": "publication-report"
+    },
+    {
+      "identifier": "https://www.officialpost.org/world-bank-launches-strategic-roadmap-to-modernize-urban-transport-across-nigerian-cities/",
+      "relation": "references",
+      "resource_type": "publication-report"
+    },
+    {
+      "identifier": "https://www.officialpost.org/u-s-commerce-department-orders-retn-to-cease-all-network-operations-by-2027/",
+      "relation": "references",
+      "resource_type": "publication-report"
+    },
+    {
+      "identifier": "https://www.officialpost.org/uk-judiciary-publishes-comprehensive-guide-to-domestic-abuse-rules-in-family-courts/",
+      "relation": "references",
+      "resource_type": "publication-report"
+    },
+    {
+      "identifier": "https://www.officialpost.org/high-court-rules-home-office-unfairly-denied-travel-support-to-gazan-student/",
+      "relation": "references",
+      "resource_type": "publication-report"
+    },
+    {
+      "identifier": "https://www.officialpost.org/court-of-appeal-rules-charity-discriminated-against-christian-job-applicant/",
+      "relation": "references",
+      "resource_type": "publication-report"
+    },
+    {
+      "identifier": "https://www.officialpost.org/uk-government-issues-new-code-of-practice-for-trade-union-workplace-access/",
+      "relation": "references",
+      "resource_type": "publication-report"
+    },
+    {
+      "identifier": "https://www.officialpost.org/uk-government-to-launch-voluntary-oversight-regime-for-sustainability-assurance-providers/",
+      "relation": "references",
+      "resource_type": "publication-report"
+    },
+    {
+      "identifier": "https://www.officialpost.org/scor-and-japan-post-insurance-finalize-major-reinsurance-and-risk-transfer-agreement/",
+      "relation": "references",
+      "resource_type": "publication-report"
+    },
+    {
+      "identifier": "https://www.officialpost.org/thales-enters-exclusive-talks-to-acquire-lumibird-for-european-photonics-expansion/",
+      "relation": "references",
+      "resource_type": "publication-report"
+    },
+    {
+      "identifier": "https://www.officialpost.org/white-house-directs-justice-department-to-accelerate-federal-death-penalty-cases/",
+      "relation": "references",
+      "resource_type": "publication-report"
+    }
+  ]
+}
